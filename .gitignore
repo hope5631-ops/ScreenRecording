@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# PyInstaller / Build
+build/
+dist/
+*.spec
+# Exception: Keep our custom spec file
+!ScreenRecorderPro.spec
+
+# Inno Setup Output
+Output/
+
+# Logs & Debug
+*.log
+debug_log_copy.txt
+
+# IDE
+.vscode/
+.idea/
